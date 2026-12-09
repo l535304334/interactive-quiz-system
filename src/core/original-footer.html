@@ -1,0 +1,54 @@
+<footer id="original-bottom" class="study-footer" aria-label="常用工具">
+  <button class="original-tool" type="button" data-open-goal aria-label="每日目标（G）"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-target"/></svg><span>今日 <b id="bbToday">0</b>/<b id="bbGoal">0</b></span></button>
+  <button class="original-tool" type="button" id="bbTimerButton" data-open-timer aria-label="计时与闹钟（T）"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-clock"/></svg><span id="bbTimer">00:00</span></button>
+  <span class="original-bottom-spacer"></span>
+  <button class="original-tool" type="button" data-open-search><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-search"/></svg>搜索</button>
+  <button class="original-tool" type="button" id="original-report-shortcut"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-chart"/></svg>报告</button>
+  <button class="original-tool" type="button" data-open-study="internal-bank-tools"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-database"/></svg>数据</button>
+</footer>
+<dialog class="dlg" id="original-search" aria-labelledby="original-search-title">
+  <h2 id="original-search-title">全局搜索</h2>
+  <input id="original-search-input" type="search" class="input" aria-label="搜索整个题库" placeholder="题干、选项、答案、题源或 #题号" maxlength="100">
+  <p id="original-search-count" role="status"></p>
+  <div id="original-search-results"></div>
+  <div class="dlg-actions"><button type="button" class="btn" data-shell-close>关闭</button></div>
+</dialog>
+<dialog class="dlg" id="original-guide" aria-labelledby="original-guide-title">
+  <h2 id="original-guide-title">使用指南</h2>
+  <div class="guide-content">
+    <section aria-labelledby="guide-practice">
+      <h3 id="guide-practice">开始刷题</h3>
+      <p>单选和判断点选即判分，答对后自动跳题。答错会停在本题，可看答案、重做或手动切题。多选选齐后提交，自评题看完题目后记录自己的掌握情况。</p>
+      <p>顶部选择题源、切换顺序或随机。错题与收藏可以叠加筛选。打开「浏览」可直接看答案，点「考试」可按题源或错题组卷，交卷后查看得分。底栏可全局搜索或查看学习报告。</p>
+    </section>
+    <section aria-labelledby="guide-import">
+      <h3 id="guide-import">批量导入题库</h3>
+      <ol>
+        <li>点底栏「数据 → 批量导入题库」，在系统文件窗口中多选文件。Windows 可用 Ctrl 或 Shift 多选，手机可在支持多选的文件管理器中长按选择。</li>
+        <li>核对审核列表中的文件名和原文。待审核项处理完后，核对新增、重复和新修订数量，再点「确认导入」。点「取消整批」可放弃本次导入。</li>
+        <li>多份文件按各自的题源归类。同一题源内出现相同题号时，可在审核中改题号或删掉重复行。</li>
+      </ol>
+      <p>支持题库 JSON、UTF-8 CSV、按模板填写的 Word（DOCX）、Excel（XLSX），以及可提取文字的单栏 PDF。扫描件和复杂排版需要先校对或转换为文本。每次最多 10 份文件，单份 512 KB，整批 2 MB。内部工作区最多 200 道题。</p>
+      <p>Word 题库可用普通表格，或按题号编排的正文段落。段落用可见题号或受支持的单级数字列表，选项和答案另起行。可在题干末尾放一张行内 PNG，核对后入库。数字上下标和简单线性公式会保留，浮动图和复杂公式需要先整理。</p>
+      <p>Excel 带图题请把题干列（prompt）放在最右侧，将静态 PNG 对齐到对应题干格左上角，每题一张。在审核页核对并确认题图属于本题。若下方还有题，请把图片收在本题行内。</p>
+      <p>复制来的题目可走「数据 → 粘贴文本题库」。填写题源后点「分题 / 重新解析」。缺少答案的题会留待审核，只有确认确实没有标准答案时才设为自评题。</p>
+    </section>
+    <section aria-labelledby="guide-backup">
+      <h3 id="guide-backup">备份与恢复</h3>
+      <p>学习数据保存在设备上。点「数据 → 导出学习备份」保留题库和学习进度。恢复时选择备份 JSON，核对预览并确认替换前，先导出当前备份。</p>
+      <p>再次点底栏「数据」，或点面板里的「收起数据」，即可回到刷题。收起后可重新打开继续当前审核。</p>
+    </section>
+    <section aria-labelledby="guide-keys">
+      <h3 id="guide-keys">快捷键</h3>
+      <dl>
+        <dt>K · A–H / 1–8</dt><dd>开关键盘模式。开启后用字母或数字选择选项。字母与当前选项重合时，优先答题。</dd>
+        <dt>← / → · 空格</dt><dd>上一题 / 下一题，空格跳下一题。</dd>
+        <dt>退格 · Ctrl+Z</dt><dd>重做当前题 / 撤销上次作答。</dd>
+        <dt>W · F · B · E</dt><dd>错题 / 收藏本题 / 浏览 / 考试。</dd>
+        <dt>/ · R · M</dt><dd>搜索 / 报告 / 展开或收起数据。</dd>
+        <dt>G · T · ? · Esc</dt><dd>目标 / 计时闹钟 / 使用指南 / 关闭弹窗。</dd>
+      </dl>
+    </section>
+  </div>
+  <div class="dlg-actions"><button type="button" class="btn" data-shell-close>关闭</button></div>
+</dialog>

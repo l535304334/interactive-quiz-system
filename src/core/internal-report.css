@@ -1,0 +1,35 @@
+#practice-panel #dlgReport{width:min(calc(100vw - 26px),900px);padding:22px;overscroll-behavior:contain}
+#dlgReport .dlg-x{float:right;width:42px;height:42px;border:1px solid var(--study-line-strong);border-radius:10px;background:var(--study-paper);font-size:1.35rem;line-height:1}
+#dlgReport .report-head{margin-bottom:16px}
+#dlgReport .report-head h2{margin:0 52px 2px 0;font-size:1.5rem}
+#dlgReport .report-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+#dlgReport .stat-card{display:grid;border:1px solid var(--study-line);border-radius:12px;padding:10px 14px}
+#dlgReport .stat-card b{font-size:1.45rem;line-height:1.3;font-variant-numeric:tabular-nums}
+#dlgReport .stat-card span{color:var(--study-sub);font-size:.82rem}
+#dlgReport .stat-wrong b{color:var(--study-error)}
+#dlgReport .stat-fav b{color:var(--study-fav)}
+#dlgReport .report-grid,#dlgReport .report-rank{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+#dlgReport .report-chart,#dlgReport .rank-card{border:1px solid var(--study-line);border-radius:12px;padding:12px 14px;min-width:0}
+#dlgReport .report-chart h3,#dlgReport h3{font-size:.98rem;margin:0 0 8px}
+#dlgReport .chart-box{height:176px;position:relative}
+#dlgReport .rank-card{display:grid;gap:3px;overflow-wrap:anywhere}
+#dlgReport .rank-best{border-inline-start:3px solid var(--study-ok)}
+#dlgReport .rank-weak{border-inline-start:3px solid var(--study-fav)}
+#dlgReport .rank-card span,#dlgReport .report-empty,#dlgReport .report-head p{color:var(--study-sub);font-size:.86rem}
+#dlgReport .report-tips,#dlgReport details{margin:15px 0}
+#dlgReport summary{cursor:pointer;min-height:30px;font-weight:650}
+#dlgReport table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.88rem;text-align:left}
+#dlgReport th,#dlgReport td{padding:6px 4px;border-bottom:1px solid var(--study-line);overflow-wrap:anywhere}
+#report-wrong-list{display:grid;gap:6px}
+#report-wrong-list button{display:flex;justify-content:space-between;gap:12px;text-align:left;white-space:normal;width:100%;overflow-wrap:anywhere}
+#report-wrong-list button strong{white-space:nowrap;color:var(--study-error)}
+@media(max-width:610px){
+  #practice-panel #dlgReport{padding:14px}
+  #dlgReport .report-grid{grid-template-columns:1fr}
+  #dlgReport .stat-card{padding:7px}
+  #dlgReport .stat-card b{font-size:1.2rem}
+}
+@media(max-width:389px){
+  #practice-panel .study-header{flex-wrap:wrap;gap:6px}
+  #practice-panel .study-toolbar{flex-wrap:wrap}
+}

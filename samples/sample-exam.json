@@ -1,0 +1,236 @@
+{
+  "source": "模拟考试样本",
+  "questions": [
+    {
+      "id": "practice-1",
+      "prompt": "2 + 2 等于几？",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "practice-2",
+      "prompt": "3 + 3 等于几？",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "practice-3",
+      "prompt": "4 + 4 等于几？",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "practice-4",
+      "prompt": "5 + 5 等于几？",
+      "options": [
+        "8",
+        "9",
+        "11",
+        "10"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "practice-5",
+      "prompt": "6 + 6 等于几？",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "13"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "practice-6",
+      "prompt": "7 + 7 等于几？",
+      "options": [
+        "12",
+        "14",
+        "13",
+        "15"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "practice-7",
+      "prompt": "8 + 8 等于几？",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "practice-8",
+      "prompt": "9 + 2 等于几？",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "practice-9",
+      "prompt": "10 + 3 等于几？",
+      "options": [
+        "13",
+        "11",
+        "12",
+        "14"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "practice-10",
+      "prompt": "11 + 4 等于几？",
+      "options": [
+        "13",
+        "15",
+        "14",
+        "16"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "practice-11",
+      "prompt": "12 + 5 等于几？",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "practice-12",
+      "prompt": "13 + 6 等于几？",
+      "options": [
+        "17",
+        "18",
+        "20",
+        "19"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "practice-13",
+      "prompt": "14 + 7 等于几？",
+      "options": [
+        "21",
+        "19",
+        "20",
+        "22"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "practice-14",
+      "prompt": "15 + 8 等于几？",
+      "options": [
+        "21",
+        "23",
+        "22",
+        "24"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "practice-15",
+      "prompt": "16 + 2 等于几？",
+      "options": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "practice-16",
+      "prompt": "17 + 3 等于几？",
+      "options": [
+        "18",
+        "19",
+        "21",
+        "20"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "practice-17",
+      "prompt": "18 + 4 等于几？",
+      "options": [
+        "22",
+        "20",
+        "21",
+        "23"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "practice-18",
+      "prompt": "19 + 5 等于几？",
+      "options": [
+        "22",
+        "24",
+        "23",
+        "25"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "practice-19",
+      "prompt": "20 + 6 等于几？",
+      "options": [
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "practice-20",
+      "prompt": "21 + 7 等于几？",
+      "options": [
+        "26",
+        "27",
+        "29",
+        "28"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "practice-21",
+      "prompt": "22 + 8 等于几？",
+      "options": [
+        "30",
+        "28",
+        "29",
+        "31"
+      ],
+      "answer": "A"
+    }
+  ]
+}

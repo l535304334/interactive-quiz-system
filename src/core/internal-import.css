@@ -1,0 +1,27 @@
+#internal-import-review{border:1px solid var(--study-line);border-radius:10px;color:var(--study-ink)}
+#internal-import-review>summary{padding:8px 12px}
+#internal-import-review-list{display:flex;gap:5px;flex-wrap:wrap;max-height:177px;overflow:auto;padding:8px 12px}
+#internal-import-review-list button{min-height:34px}
+#internal-import-review-list button[aria-pressed=true]{border-color:var(--study-accent);background:var(--study-accent-soft)}
+#internal-import-workbench{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 12px 12px;color:var(--study-sub)}
+#internal-import-workbench h3{margin:6px 0;font-size:.96rem;color:var(--study-ink)}
+#internal-import-original{margin:0;max-height:365px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:9px;border-radius:7px;background:var(--study-muted)}
+#internal-import-fields,#internal-import-fields label{display:grid;gap:5px}
+#internal-import-fields input,#internal-import-fields select,#internal-import-fields textarea{width:100%;min-width:0;padding:6px;border:1px solid var(--study-line-strong);border-radius:6px;background:var(--study-paper);color:var(--study-ink);font:inherit}
+#internal-import-answer-hint,#internal-import-issue{font-size:.82rem}
+#internal-import-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+@media(max-width:620px){#internal-import-workbench{grid-template-columns:1fr}}
+
+#internal-import-fields #internal-import-ack-label{display:flex;align-items:center;gap:7px}
+#internal-import-fields #internal-import-ack{width:18px;height:18px;accent-color:var(--study-accent)}
+
+.internal-paste-body,.internal-paste-body label{display:grid;gap:6px;padding:5px}
+.internal-paste-body input,.internal-paste-body textarea{width:100%;font:inherit;border:1px solid var(--study-line-strong);border-radius:6px;background:var(--study-paper);color:var(--study-ink);padding:6px}
+#practice-question-origin{font-size:.85rem;margin:7px 0;color:var(--study-sub)}
+#practice-question-origin pre{white-space:pre-wrap;overflow-wrap:anywhere}
+
+#internal-import-origin-span{font-size:.79rem;overflow-wrap:anywhere;padding:0 0 5px}
+#internal-import-origin-span:empty{display:none}
+
+.internal-question-picture{display:block;max-inline-size:min(100%,36rem);max-block-size:40vh;object-fit:contain;margin-block:8px 14px}
+.internal-question-picture[hidden]{display:none}

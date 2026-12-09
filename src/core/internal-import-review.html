@@ -1,0 +1,31 @@
+
+            <details id="internal-import-review" hidden>
+              <summary id="internal-import-review-title">导入审核</summary>
+              <div id="internal-import-review-list" aria-label="待导入题目"></div>
+              <div id="internal-import-workbench" hidden>
+                <section>
+                  <h3 id="internal-import-location">原文</h3>
+                  <p id="internal-import-origin-span"></p>
+                  <pre id="internal-import-original" tabindex="0"></pre>
+                  <img id="internal-import-picture" class="internal-question-picture" alt="" hidden>
+                  <button id="internal-import-confirm-picture" class="study-quiet" type="button" hidden>确认题图属于本题</button>
+                </section>
+                <section id="internal-import-editor">
+                  <h3>校对题目</h3>
+                  <p id="internal-import-issue" role="status"></p>
+                  <button type="button" class="study-quiet" id="internal-import-delete-row" hidden>从本批删除此题</button>
+                  <div id="internal-import-fields">
+                    <label>题号<input id="internal-import-row-id" type="text" maxlength="80"></label>
+                    <label>题型<select id="internal-import-type"><option value="single">单选</option><option value="multiple">多选</option><option value="judgment">判断</option><option value="self">自评（明确无标准答案）</option></select></label>
+                    <label>题干<textarea id="internal-import-prompt" rows="3" maxlength="1000"></textarea></label>
+                    <div id="internal-import-options"></div>
+                    <label>答案<input id="internal-import-answer" type="text" maxlength="80"></label>
+                    <p id="internal-import-answer-hint"></p>
+                    <label id="internal-import-explanation-label" hidden>解析<textarea id="internal-import-explanation" maxlength="1500" rows="2"></textarea></label>
+                    <label id="internal-import-ack-label" hidden><input id="internal-import-ack" type="checkbox"><span id="internal-import-ack-text"></span></label>
+                    <button type="button" class="study-quiet" id="internal-import-validate">应用并校验</button>
+                    <button type="button" class="study-quiet" id="internal-import-discard">放弃本题修改</button>
+                  </div>
+                </section>
+              </div>
+            </details>

@@ -1,0 +1,10 @@
+
+#internal-snapshots{border:1px solid var(--study-line);border-radius:10px}
+#internal-snapshots summary{padding:8px 12px}
+.internal-snapshot-body{display:grid;gap:7px;padding:8px 12px;color:var(--study-sub);font-size:.84rem}
+#internal-snapshot-now{justify-self:start}
+#internal-snapshot-status:empty{display:none}
+.internal-snapshot-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px solid var(--study-line)}
+.internal-snapshot-row strong{color:var(--study-ink);font-variant-numeric:tabular-nums;margin-inline-end:5px}
+.internal-snapshot-row button{flex:none}
+

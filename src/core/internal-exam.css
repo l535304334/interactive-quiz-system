@@ -1,0 +1,86 @@
+/* Exam presentation uses the original exam bar, card, pager and result structure. */
+.study-toolbar{display:flex;gap:7px;min-width:0}
+.study-toolbar button{white-space:nowrap}
+#practice-panel{--exam-width:780px;--exam-sm:.8438rem}
+#examPane{color:var(--study-ink)}
+#examPane .exam-bar{
+  position:sticky;top:0;z-index:40;background:var(--study-bg);
+  background:color-mix(in srgb,var(--study-bg) 85%,transparent);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--study-line);
+}
+#examPane .exam-bar-inner{
+  max-width:var(--exam-width);margin:0 auto;padding:12px 20px;display:flex;
+  align-items:center;gap:14px;
+}
+#examPane .exam-bar-inner strong{white-space:nowrap}
+#examPane .exam-countdown{color:var(--study-error);font-weight:650;font-size:var(--exam-sm);font-variant-numeric:tabular-nums}
+#examPane .exam-bar-spacer{flex:1}
+#examPane .exam-stage{max-width:var(--exam-width);padding:22px 20px 70px;margin:auto}
+#examPane .exam{display:flex;flex-direction:column;gap:14px}
+#examPane .card{
+  background:var(--study-paper);border:1px solid var(--study-line);border-radius:16px;
+  box-shadow:var(--study-shadow);min-width:0;
+}
+#examPane .exam-progress{padding:12px 16px;display:flex;flex-direction:column;gap:8px;position:sticky;top:69px;z-index:10}
+#examPane .exam-progress-info{display:flex;align-items:center;gap:8px;font-size:var(--exam-sm);color:var(--study-sub);flex-wrap:wrap}
+#examPane .pg-track{height:6px;overflow:hidden;background:var(--study-muted);border-radius:999px}
+#examPane .pg-fill{height:100%;background:var(--study-accent);border-radius:inherit}
+#examPane .q-tags{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#examPane .tag{background:var(--study-muted);padding:3px 8px;border-radius:999px;color:var(--study-sub);font-size:.78rem;overflow-wrap:anywhere}
+#examPane .tag-src{background:var(--study-accent-soft);color:var(--study-accent)}
+#examPane .tag-done,.stat-ok{background:var(--study-ok-bg);color:var(--study-ok)}
+#examPane .exam-card{padding:18px 22px}
+#examPane .exam-q{font-weight:600;line-height:1.65;margin:10px 0 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+#examPane .q-options{display:grid;gap:7px;}
+#examPane .option{
+  display:flex;align-items:center;gap:10px;min-height:44px;width:100%;padding:8px 11px;text-align:left;
+  border:1px solid var(--study-line-strong);border-radius:9px;background:var(--study-paper);
+}
+#examPane .option-key{display:grid;place-items:center;flex:none;min-width:25px;padding-inline:4px;height:25px;border-radius:6px;background:var(--study-muted);font-size:.8rem}
+#examPane .option-text{overflow-wrap:anywhere}
+#examPane .is-selected{background:var(--study-accent-soft);border-color:var(--study-accent-line)}
+#examPane .is-correct{background:var(--study-ok-bg);color:var(--study-ok);border-color:var(--study-ok)}
+#examPane .is-wrong{background:var(--study-error-bg);color:var(--study-error);border-color:var(--study-error)}
+#examPane .page-nav,#examPane .btn-row,#examPane .exam-submit{
+  display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0 20px;
+}
+#examPane .page-info{color:var(--study-sub);font-variant-numeric:tabular-nums}
+#examPane .exam-result{padding:24px;text-align:center}
+#examPane .exam-score{font-size:2.4rem;font-weight:750;margin:12px 0 4px;letter-spacing:.02em}
+#examPane .exam-score b{color:var(--study-accent)}
+#examPane .exam-pct{display:block;font-size:.9375rem;color:var(--study-sub);font-weight:500;margin-top:2px}
+#examPane .exam-stats{display:flex;justify-content:center;gap:10px;margin:16px 0;flex-wrap:wrap}
+#examPane .exam-stats span{padding:6px 14px;border-radius:999px;font-size:var(--exam-sm);font-weight:600}
+#examPane .stat-err{background:var(--study-error-bg);color:var(--study-error)}
+#examPane .stat-mut{background:var(--study-muted);color:var(--study-sub)}
+#examPane .exam-result h4{margin:18px 0 8px;font-size:var(--exam-sm);color:var(--study-sub)}
+#examPane .exam-wrong-list{list-style:none;margin:0 0 16px;padding:0;text-align:left;max-height:300px;overflow:auto}
+#examPane .exam-wrong-list li{padding:8px 12px;border-bottom:1px dashed var(--study-line);font-size:var(--exam-sm);overflow-wrap:anywhere}
+#practice-panel .btn,#examPane .page-btn{
+  min-height:42px;padding:7px 11px;border:1px solid var(--study-line-strong);
+  border-radius:9px;background:var(--study-paper);color:var(--study-ink);font-weight:650;white-space:nowrap;
+}
+#practice-panel .btn-primary{background:var(--study-accent);color:var(--study-accent-text);border-color:var(--study-accent)}
+#practice-panel .dlg{
+  width:min(calc(100vw - 28px),435px);max-height:calc(100vh - 35px);padding:20px;
+  background:var(--study-paper);color:var(--study-ink);border:1px solid var(--study-line);
+  border-radius:16px;box-shadow:var(--study-shadow);
+}
+#practice-panel .dlg::backdrop{background:rgba(22,24,37,.47)}
+#practice-panel .dlg h2{font-size:1.2rem;margin-bottom:10px}
+#practice-panel .dlg .form-field{display:grid;gap:5px;margin-bottom:10px}
+#practice-panel .dlg .input{width:100%;min-height:42px;padding:7px 10px;border:1px solid var(--study-line-strong);border-radius:9px;background:var(--study-paper);color:var(--study-ink)}
+#practice-panel .dlg .form-note,#exam-setup-status{font-size:var(--exam-sm);color:var(--study-sub)}
+#practice-panel .dlg-actions{display:flex;justify-content:flex-end;gap:7px;margin-top:12px}
+#exam-history{display:grid;gap:5px;max-height:130px;overflow:auto;margin-top:9px}
+#exam-history>button{text-align:left;white-space:normal}
+#examPane .exam-live{padding:8px 12px;margin-bottom:12px;background:var(--study-accent-soft);color:var(--study-ink);border-radius:8px}
+#examPane .exam-live:empty{padding:0;margin:0}
+@media(max-width:525px){
+  #examPane .exam-bar-inner{padding:8px 11px;gap:6px}
+  #examPane .exam-progress{top:59px}
+  #examPane .exam-stage{padding:12px 12px 40px}
+  #examPane .exam-card{padding:13px}
+  #practice-panel .study-toolbar button,#examPane .btn,#examPane .page-btn{min-height:44px}
+  #practice-panel .study-toolbar button{padding-inline:7px;font-size:.82rem}
+}

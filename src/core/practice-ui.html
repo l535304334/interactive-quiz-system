@@ -1,0 +1,118 @@
+<main id="practice-panel" hidden>
+  <header class="study-header">
+    <div class="study-brand"><span class="study-mark" aria-hidden="true">题</span><span>刷题系统</span></div>
+    <button class="study-quiet" type="button" data-open-study="internal-bank-tools">数据管理</button>
+  </header>
+  <div class="study-shell">
+    <header class="study-intro">
+      <h1>普通练习</h1>
+      <p id="internal-counts" class="study-sr-only"></p>
+    </header>
+    <dl class="study-metrics" aria-label="学习概况">
+      <div><dt>题库题数</dt><dd data-metric="total">—</dd></div>
+      <div><dt>客观答对</dt><dd data-metric="objective">—</dd></div>
+      <div><dt>错题</dt><dd data-metric="wrong">—</dd></div>
+      <div><dt>收藏</dt><dd data-metric="favorites">—</dd></div>
+    </dl>
+    <section class="study-card study-filters" aria-label="筛选练习题">
+      <select id="practice-source-filter" aria-label="按题源筛选"><option value="">全部题源</option></select>
+      <input type="search" id="practice-search" aria-label="搜索题目" placeholder="搜索题干或选项" maxlength="100">
+      <div class="study-filter-modes">
+        <button class="study-quiet" id="practice-filter-wrong" type="button" aria-pressed="false">错题</button>
+        <button class="study-quiet" id="practice-filter-favorite" type="button" aria-pressed="false">收藏</button>
+      </div>
+    </section>
+    <div class="study-layout">
+      <section class="study-card study-question-card" aria-label="练习题">
+        <div id="practice-empty" class="study-empty" hidden>
+          <h2>题库是空的</h2>
+          <p>导入 JSON 题库后开始练习。</p>
+          <button class="study-primary" type="button" data-open-study="internal-bank-tools" data-keep-study-open>导入题库</button>
+        </div>
+        <div id="practice-no-results" class="study-empty" hidden>
+          <h2>没有匹配的题目</h2>
+          <p>可以更换搜索词或清除筛选。</p>
+          <button class="study-quiet" id="practice-clear-filters" type="button">清除筛选</button>
+        </div>
+        <div id="practice-content" hidden>
+          <div class="study-progress">
+            <span id="practice-position"></span>
+            <span id="practice-completion"></span>
+          </div>
+          <progress id="practice-progress" aria-label="已完成题目进度" max="1" value="0"></progress>
+          <form>
+            <div class="study-question-top">
+              <div class="study-meta"><span id="practice-kind"></span><span id="practice-source"></span></div>
+              <button id="internal-favorite" class="study-quiet" type="button" aria-pressed="false" disabled>收藏此题</button>
+            </div>
+            <h2 data-practice-question></h2>
+            <fieldset disabled></fieldset>
+            <p class="study-feedback" role="status" data-practice-feedback></p>
+            <div class="study-submit-row">
+              <button class="study-primary" data-practice="submit" type="submit" disabled>提交答案</button>
+              <button class="study-quiet" data-practice="undo" type="button" disabled>撤销最近一步</button>
+            </div>
+          </form>
+          <nav class="study-question-nav" aria-label="题目导航">
+            <button class="study-quiet" id="practice-prev" type="button" aria-disabled="true">← 上一题</button>
+            <select id="practice-picker" aria-label="跳转到题目" disabled></select>
+            <button class="study-quiet" id="practice-next" type="button" aria-disabled="true">下一题 →</button>
+          </nav>
+        </div>
+        <p id="practice-result-notice" class="study-feedback" role="status"></p>
+        <div class="study-workspace">
+          <p role="status" data-practice-status data-state="LOCKED">工作区已锁定。</p>
+          <button class="study-quiet" data-practice="confirm" type="button" hidden>核实提交</button>
+          <button class="study-quiet" data-practice="retry" type="button" hidden>继续原提交</button>
+        </div>
+      </section>
+      <aside class="study-sidebar" aria-label="题库与学习统计">
+        <details class="study-card study-tools" id="internal-bank-tools">
+          <summary>题库与备份</summary>
+          <div class="study-tools-body">
+            <button class="study-quiet study-tools-close" type="button" data-close-study>收起数据</button>
+            <label for="internal-import-target">导入到</label>
+            <select id="internal-import-target" aria-label="选择导入题源"><option value="">按文件题源识别</option></select>
+            <label class="study-file" for="internal-import"><span>批量导入题库</span><small>题库 JSON</small>
+              <input id="internal-import" type="file" accept=".json,application/json" disabled></label>
+            <label class="study-file" for="internal-restore"><span>恢复备份</span><small>学习备份 JSON</small>
+              <input id="internal-restore" type="file" accept=".json,application/json" disabled></label>
+            <button class="study-quiet study-export" id="internal-export" type="button" disabled>导出学习备份</button>
+            <div id="internal-source-manager" class="study-source-manager" hidden>
+              <label for="internal-source-edit">题源管理</label>
+              <select id="internal-source-edit" aria-label="选择要改名的题源"><option value="">选择题源</option></select>
+              <input type="text" id="internal-source-name" aria-label="新题源名称" placeholder="新的题源名称" maxlength="80">
+              <button class="study-quiet" id="internal-source-rename" type="button" disabled>保存题源名称</button>
+              <div class="study-source-order">
+                <button class="study-quiet" id="internal-source-move-up" type="button" disabled>上移题源</button>
+                <button class="study-quiet" id="internal-source-move-down" type="button" disabled>下移题源</button>
+              </div>
+              <button class="study-danger" id="internal-source-remove" type="button" disabled>移除所选题源</button>
+              <div id="internal-source-remove-box" class="study-source-remove" hidden>
+                <p id="internal-source-remove-summary" role="status"></p>
+                <div class="study-confirm">
+                  <button class="study-danger" id="internal-source-remove-confirm" type="button" disabled>确认移除</button>
+                  <button class="study-quiet" id="internal-source-remove-cancel" type="button">取消移除</button>
+                </div>
+              </div>
+            </div>
+            <p id="internal-status" role="status"></p>
+            <div class="study-confirm">
+              <button class="study-primary" id="internal-import-confirm" type="button" hidden>确认导入</button>
+              <button class="study-danger" id="internal-restore-confirm" type="button" hidden>确认替换</button>
+              <button class="study-quiet" id="internal-restore-cancel" type="button" hidden>取消恢复</button>
+            </div>
+          </div>
+        </details>
+        <section class="study-card study-report" aria-labelledby="practice-report-title">
+          <h2 id="practice-report-title">每日学习统计</h2>
+          <p id="practice-report-empty">已有作答会显示在这里。</p>
+          <table hidden><thead><tr><th scope="col">日期</th><th scope="col">学习次数</th><th scope="col">答对/作答</th><th scope="col">自评次数</th></tr></thead><tbody></tbody></table>
+          <p id="practice-self-total" hidden></p>
+          <p id="practice-history-total" hidden></p>
+        </section>
+        <button class="study-quiet study-refresh" data-practice="refresh" type="button">刷新工作区</button>
+      </aside>
+    </div>
+  </div>
+</main>

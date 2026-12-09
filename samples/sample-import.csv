@@ -1,0 +1,5 @@
+﻿source,id,type,prompt,A,B,C,answer
+CSV 导入样本,sample-single,single,"1 + 2 等于几？",2,3,4,B
+CSV 导入样本,sample-multiple,multiple,下列哪些是偶数？,2,3,4,A|C
+CSV 导入样本,sample-judgment,judgment,长方形有四个直角。,,,,true
+CSV 导入样本,sample-self,self,用自己的话说明什么是偶数。,,,,

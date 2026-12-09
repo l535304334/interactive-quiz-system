@@ -1,0 +1,41 @@
+<header class="study-header original-header">
+  <div class="original-brand">
+    <div class="original-brand-title"><b aria-hidden="true">题</b><div><h1>刷题系统</h1><span>内部测试版</span></div></div>
+    <div class="original-brand-actions">
+      <button type="button" class="original-tool" id="hdrTimer" data-open-timer aria-label="计时与闹钟（T）"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-clock"/></svg><span id="hdrTimerText">00:00</span></button>
+      <button type="button" class="original-tool" id="btnTheme" aria-label="切换主题"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-theme"/></svg></button>
+    </div>
+  </div>
+  <nav id="original-toolbar" aria-label="刷题工具栏">
+    <div class="original-pills">
+      <svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-book"/></svg>
+      <select id="practice-source-filter" aria-label="按题源筛选"><option value="">全部题源</option></select>
+      <button type="button" id="original-order" aria-pressed="false" class="original-tool"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-shuffle"/></svg><span>顺序</span></button>
+      <button type="button" id="original-keys" aria-pressed="false" class="original-tool"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-keyboard"/></svg>键盘</button>
+    </div>
+    <div class="original-pills">
+      <button type="button" id="practice-filter-wrong" aria-pressed="false" class="original-tool"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-flag"/></svg>错题</button>
+      <button type="button" class="original-tool" disabled title="到期复习尚待时钟异常规则裁定"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-rotate"/></svg>复习</button>
+      <button type="button" id="practice-filter-favorite" aria-pressed="false" class="original-tool"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-star"/></svg>收藏</button>
+    </div>
+    <div class="original-pills">
+      <button type="button" id="original-browse" aria-pressed="false" class="original-tool"><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-list"/></svg>浏览</button>
+      <button type="button" id="internal-open-exam" class="original-tool" disabled><svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-file"/></svg>考试</button>
+      <details id="original-more"><summary class="original-tool">更多 <svg class="original-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="#i-chevron"/></svg></summary>
+        <div class="original-menu">
+          <button type="button" class="original-tool" data-open-search>搜索 <kbd>/</kbd></button>
+          <button type="button" class="original-tool" id="internal-open-report" disabled>学习报告 <kbd>R</kbd></button>
+          <button type="button" class="original-tool" data-open-study="internal-bank-tools">数据管理 <kbd>M</kbd></button>
+          <button type="button" class="original-tool" data-open-goal>每日目标 <kbd>G</kbd></button>
+          <button type="button" class="original-tool" data-open-guide>使用指南 <kbd>?</kbd></button>
+        </div>
+      </details>
+    </div>
+  </nav>
+  <label id="original-wrong-threshold" class="original-threshold" hidden>累计错次 <select id="original-wrong-count" aria-label="累计错次"><option value="1">1 次以上</option><option value="2">2 次以上</option><option value="3">3 次以上</option><option value="5">5 次以上</option><option value="10">10 次以上</option></select></label>
+  <div class="original-progress">
+    <div class="original-progress-row"><span>进度</span><progress id="practice-progress" aria-label="已完成题目进度" max="1" value="0"></progress><span id="practice-completion"></span></div>
+    <button id="goalStrip" type="button" data-open-goal aria-label="每日目标（G）"><span>今日</span><progress id="pgGoalFill" aria-label="今日目标进度" max="1" value="0"></progress><span id="pgGoalText">0 / 0</span></button>
+  </div>
+  <p role="status" id="original-routine-status"></p>
+</header>

@@ -1,0 +1,43 @@
+{
+  "source": "综合练习",
+  "questions": [
+    {
+      "id": "one",
+      "type": "multiple",
+      "prompt": "选择所有大于 0 的数。",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "−1"
+      ],
+      "answer": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "id": "judge",
+      "type": "judgment",
+      "prompt": "圆形没有直边。",
+      "answer": true
+    },
+    {
+      "id": "explain",
+      "type": "self",
+      "prompt": "不看参考资料，你能解释什么是质数吗？",
+      "answer": null
+    },
+    {
+      "id": "choose",
+      "type": "single",
+      "prompt": "下面哪个数是偶数？",
+      "options": [
+        "3",
+        "8",
+        "9"
+      ],
+      "answer": "B"
+    }
+  ]
+}

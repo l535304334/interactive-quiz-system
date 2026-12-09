@@ -1,0 +1,37 @@
+.original-brand{justify-content:space-between}
+.original-brand-title,.original-brand-actions{display:flex;align-items:center;gap:10px}
+.original-brand-title>b{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:var(--study-accent);color:var(--study-accent-text);font-size:1.4rem}
+#hdrTimer,#bbTimerButton{font-variant-numeric:tabular-nums}
+#hdrTimer{background:var(--study-muted)}
+#btnTheme{min-width:40px}
+.original-progress{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.original-progress-row,#goalStrip{display:flex;align-items:center;gap:7px;min-width:0}
+#goalStrip{border:0;background:transparent;color:inherit;padding:0;text-align:left;min-height:32px}
+#original-bottom .original-bottom-spacer{flex:1}
+#original-bottom .original-tool{padding-inline:7px}
+#original-routine-status{color:var(--study-sub);font-size:.85rem;margin-top:3px}
+#original-routine-status:empty{display:none}
+#dlgGoal .goal-preview,#dlgTimer .timer-hero{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+#dlgGoal .ring-wrap,#dlgTimer .ring-wrap{position:relative;display:grid;flex:none;place-items:center}
+#dlgGoal .ring-text,#dlgTimer .ring-center{position:absolute;text-align:center;line-height:1.35}
+#dlgGoal .ring-bg,#dlgTimer .ring-bg{fill:none;stroke:var(--study-line);stroke-width:7}
+#dlgGoal .ring-fg,#dlgTimer .ring-fg{fill:none;stroke:var(--study-accent);stroke-width:7;transform:rotate(-90deg);transform-origin:center;stroke-linecap:round}
+#dlgTimer .timer-big{font-size:1.5rem;display:block;font-variant-numeric:tabular-nums}
+#dlgTimer .timer-side{width:100%}
+#dlgTimer .stat-line{display:flex;justify-content:space-between;gap:8px;margin:5px 0}
+#dlgGoal .muted,#dlgTimer .muted{color:var(--study-sub);font-size:.85rem}
+#dlgGoal .quick-row,#dlgTimer .quick-row{display:flex;flex-wrap:wrap;gap:5px}
+#dlgTimer .alarm-box{border:1px solid var(--study-line);border-radius:12px;padding:10px}
+#dlgTimer .alarm-box label{padding:0;margin:0;border:0;min-height:0}
+#practice-panel #dlgTimer .form-inline{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#dlgTimer .form-inline .input{width:62px}
+#dlgTimer .alarm-body .form-note{margin-top:7px}
+#dlgTimer .switch input{height:21px;width:21px}
+#dlgEnc .enc-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;color:var(--study-sub)}
+@media(max-width:430px){
+  #original-bottom{gap:1px}
+  #original-bottom .original-tool{font-size:.80rem;padding-inline:4px;gap:4px}
+  #original-bottom .original-icon{width:15px;height:15px}
+  #original-bottom .original-bottom-spacer{display:none}
+  .original-brand-actions{gap:3px}
+}
