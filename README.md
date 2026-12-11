@@ -169,3 +169,5 @@ node --test tests/legacy/data-foundation.test.cjs
 - 完整文档入口：[docs/index.md](docs/index.md)
 - 贡献与安全报告：[.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) · [.github/SECURITY.md](.github/SECURITY.md)
 - 开源协议：[MIT License](LICENSE)
+
+第三方组件的许可与版权声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
